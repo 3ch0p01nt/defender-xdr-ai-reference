@@ -2,7 +2,7 @@
 
 A reference guide mapping every AI capability in the Microsoft Defender XDR unified portal — how it works, what type of AI is involved, and where to find the authoritative documentation.
 
-All content sourced exclusively from **public Microsoft Learn documentation**. No Microsoft Confidential material.
+All content sourced from **public Microsoft Learn documentation**.
 
 ---
 
@@ -265,7 +265,3 @@ Security Copilot's **LLM-powered data processing** consolidates incident data fr
 ## License
 
 MIT
-
-## Disclaimer
-
-This document references publicly available Microsoft documentation. All links point to [Microsoft Learn](https://learn.microsoft.com). No Microsoft Confidential or NDA-restricted content is included. Information is current as of April 2026 and may change as features evolve.
